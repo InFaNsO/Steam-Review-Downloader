@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Claude Code session files
+.claude/
+
+# Downloaded review files (keep outputs local)
+*.json
+*.jsonl
+*.csv
